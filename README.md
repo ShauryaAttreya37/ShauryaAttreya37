@@ -50,4 +50,3 @@ Mostly Python, PyTorch, JAX and Julia. TypeScript and React when something needs
   <img alt="Streamlines of flow past a cylinder" src="assets/flow-light.svg" width="100%">
 </picture>
 
-<p align="center"><sub><a href="assets/gen.py">assets/gen.py</a> draws the banner and the flow line above. The crack fringes come from the Williams series and the streamlines from potential flow around a cylinder. The air-quality and imaging panels are illustrations, not real data. I typeset the equation in LaTeX.</sub></p>
