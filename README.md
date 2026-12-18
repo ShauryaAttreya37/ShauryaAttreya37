@@ -1,7 +1,7 @@
 <a href="https://shauryaattreya.com">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Shaurya Attreya. I teach neural networks some physics, then try to catch them being wrong. Panels show fracture, fluids, air quality, imaging, physics labs and neural nets." src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Shaurya Attreya. I teach neural networks some physics, then try to catch them being wrong. Panels show fracture, fluids, air quality, imaging, physics labs and neural nets." src="assets/banner-light.svg" width="100%">
 </picture>
 </a>
 

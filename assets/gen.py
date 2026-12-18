@@ -1,6 +1,6 @@
 """Generate the profile README graphics.
 
-header-*.svg   Six animated panels (crack-tip fringes from the Williams series with T-stress, potential
+banner-*.svg   Six animated panels (crack-tip fringes from the Williams series with T-stress, potential
                flow past a cylinder, an illustrative forecast, a patch-attention map, a pendulum, a small
                network) next to a physics-informed loss. eq.svg is eq.tex rendered with
                `latex eq.tex && dvisvgm --no-fonts --exact-bbox -o eq.svg eq.dvi`.
@@ -359,6 +359,6 @@ path {{ fill: none; }}
 
 if __name__ == "__main__":
     for theme in THEMES:
-        for name, fn in (("header", header), ("metrics", metrics), ("flow", flow)):
+        for name, fn in (("banner", header), ("metrics", metrics), ("flow", flow)):
             (OUT / f"{name}-{theme}.svg").write_text(fn(theme), encoding="utf-8")
     print("wrote", sorted(p.name for p in OUT.glob("*.svg")))
