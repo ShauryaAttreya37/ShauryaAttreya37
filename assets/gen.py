@@ -218,20 +218,20 @@ def flow(theme):
                 pts.append((x, cy - sign * streamline_y(x - cx, psi, a)))
             d = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
             op = 0.95 - 0.12 * j
-            lines.append(f'<path d="{d}" stroke="{c["accent"]}" stroke-opacity="{op * 0.22:.2f}" stroke-width="1.2"/>')
+            lines.append(f'<path d="{d}" stroke="{c["accent"]}" stroke-opacity="{op * 0.35:.2f}" stroke-width="2.2"/>')
             lines.append(f'<path class="s" d="{d}" stroke="{c["accent"]}" stroke-opacity="{op:.2f}" '
                          f'style="animation-delay:-{(j * 0.53 + (sign > 0) * 0.29) % 1.8:.2f}s"/>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Streamlines of flow past a cylinder">
 <style>
 path {{ fill: none; }}
-.s {{ stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 2 52; animation: flow 1.8s linear infinite; }}
+.s {{ stroke-width: 4.5; stroke-linecap: round; stroke-dasharray: 3 51; animation: flow 1.8s linear infinite; }}
 @keyframes flow {{ to {{ stroke-dashoffset: -54; }} }}
 {REDUCED_MOTION}
 </style>
 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".15" stop-color="#fff"/><stop offset=".85" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <mask id="m"><rect width="{w}" height="{h}" fill="url(#g)"/></mask></defs>
 <g mask="url(#m)">{"".join(lines)}</g>
-<circle cx="{cx}" cy="{cy}" r="{a}" fill="{c["bg"]}" stroke="{c["muted"]}" stroke-width="1.6"/>
+<circle cx="{cx}" cy="{cy}" r="{a}" fill="{c["bg"]}" stroke="{c["muted"]}" stroke-width="2.4"/>
 </svg>
 '''
 
