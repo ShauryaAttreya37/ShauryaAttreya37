@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://shauryaattreya.com"><img alt="Website" src="https://img.shields.io/badge/shauryaattreya.com-0b0f17?style=flat-square&labelColor=0b0f17&color=39c5cf"></a>
   <a href="https://doi.org/10.5281/zenodo.24737971"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24737971.svg"></a>
-  <a href="https://linkedin.com/in/shaurya-attreya"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-shaurya--attreya-0a66c2?style=flat-square"></a>
+  <a href="https://linkedin.com/in/shauryaattreya"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-shaurya--attreya-0a66c2?style=flat-square"></a>
 </p>
 
 I'm in my last year of school (CBSE Class XII). Most of what I build is machine learning that has to agree with physics: finding crack tips in strain fields, forecasting air pollution in Delhi, running fluid simulations on a GPU and reading knee MRIs. I write the evaluation rules down before I train anything, and I report what came out, bad numbers included.
